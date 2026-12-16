@@ -1,10 +1,10 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
 import 'package:isar/isar.dart';
 import 'package:isar_inspector/connect_client.dart';
 import 'package:isar_inspector/connected_layout.dart';
 import 'package:isar_inspector/error_screen.dart';
+import 'package:material_ui/material_ui.dart';
 
 class ConnectionScreen extends StatefulWidget {
   const ConnectionScreen({

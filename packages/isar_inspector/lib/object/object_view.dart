@@ -1,9 +1,9 @@
-import 'package:flutter/material.dart';
 import 'package:isar/isar.dart';
 import 'package:isar_inspector/object/isar_object.dart';
 import 'package:isar_inspector/object/property_embedded_view.dart';
 import 'package:isar_inspector/object/property_link_view.dart';
 import 'package:isar_inspector/object/property_view.dart';
+import 'package:material_ui/material_ui.dart';
 
 class ObjectView extends StatelessWidget {
   const ObjectView({
