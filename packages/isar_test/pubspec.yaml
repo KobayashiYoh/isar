@@ -24,6 +24,7 @@ dependencies:
   meta: ^1.19.0
   path: ^1.9.1
   path_provider: ^2.1.6
+  # flutter_test が test_api 0.7.14 に固定しているため、test は 1.32.x、test_api は 0.7.14 が上限
   test: ^1.32.0
   test_api: ^0.7.14
 
@@ -35,6 +36,7 @@ dev_dependencies:
     version: any
     hosted: https://pub.isar-community.dev
   json_serializable: ^6.15.2
+  # very_good_analysis 11.x は新規 lint により 907 件の指摘が増え、コード全体の修正が必要になるため 3.x のまま
   very_good_analysis: ^3.1.0
 
 dependency_overrides:

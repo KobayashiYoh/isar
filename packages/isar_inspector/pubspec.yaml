@@ -25,6 +25,7 @@ dependencies:
 dev_dependencies:
   build_runner: ^2.17.1
   flutter_lints: ^6.0.0
+  # very_good_analysis 11.x は新規 lint により 71 件の指摘が増え、コード全体の修正が必要になるため 3.x のまま
   very_good_analysis: ^3.1.0
 
 flutter:

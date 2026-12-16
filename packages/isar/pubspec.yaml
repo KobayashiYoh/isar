@@ -20,6 +20,8 @@ dependencies:
   meta: ^1.19.0
 
 dev_dependencies:
+  # ffigen 23.x は生成コードの形式が変わり、cbindgen・libclang で bindings.dart を再生成して検証する必要があるため 7.x のまま
   ffigen: ^7.1.0
   test: ^1.34.0
+  # very_good_analysis 11.x は新規 lint により 376 件の指摘が増え、コード全体の修正が必要になるため 3.x のまま
   very_good_analysis: ^3.1.0
