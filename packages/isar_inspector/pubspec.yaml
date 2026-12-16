@@ -15,7 +15,7 @@ dependencies:
   flutter_svg: ^2.6.0
   font_awesome_flutter: ^11.0.0
   go_router: ^18.2.1
-  google_fonts: 6.1.0
+  google_fonts: ^9.0.0
   isar:
     path: ../isar
   material_ui: ^1.14.0
