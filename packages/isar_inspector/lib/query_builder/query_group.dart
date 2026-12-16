@@ -1,6 +1,6 @@
-import 'package:flutter/material.dart';
 import 'package:isar/isar.dart';
 import 'package:isar_inspector/query_builder/query_filter.dart';
+import 'package:material_ui/material_ui.dart';
 
 class QueryGroup extends StatelessWidget {
   const QueryGroup({

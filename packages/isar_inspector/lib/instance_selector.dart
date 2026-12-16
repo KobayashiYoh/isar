@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
+import 'package:material_ui/material_ui.dart';
 
 class InstanceSelector extends StatefulWidget {
   const InstanceSelector({
@@ -57,7 +57,7 @@ class _InstanceSelectorState extends State<InstanceSelector>
               color: theme.colorScheme.secondaryContainer,
               child: SizeTransition(
                 sizeFactor: _animation,
-                axisAlignment: -1,
+                alignment: AlignmentDirectional.topStart,
                 child: Column(
                   mainAxisSize: MainAxisSize.min,
                   crossAxisAlignment: CrossAxisAlignment.stretch,

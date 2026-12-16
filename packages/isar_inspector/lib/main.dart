@@ -1,10 +1,9 @@
 // ignore: avoid_web_libraries_in_flutter
 import 'dart:html';
 
-import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
-
 import 'package:isar_inspector/connection_screen.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() async {
   if (window.navigator.userAgent.toLowerCase().contains('chrome')) {
@@ -73,8 +72,8 @@ final _router = GoRouter(
           child: Scaffold(
             body: Material(
               child: ConnectionScreen(
-                port: state.params['port']!,
-                secret: state.params['secret']!,
+                port: state.pathParameters['port']!,
+                secret: state.pathParameters['secret']!,
               ),
             ),
           ),

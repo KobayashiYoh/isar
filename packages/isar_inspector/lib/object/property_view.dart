@@ -1,7 +1,7 @@
-import 'package:flutter/material.dart';
 import 'package:isar/isar.dart';
 import 'package:isar_inspector/object/property_builder.dart';
 import 'package:isar_inspector/object/property_value.dart';
+import 'package:material_ui/material_ui.dart';
 
 class PropertyView extends StatelessWidget {
   const PropertyView({

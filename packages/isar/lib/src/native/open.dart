@@ -78,7 +78,7 @@ Future<Isar> openIsar({
   required bool relaxedDurability,
   CompactCondition? compactOnLaunch,
 }) async {
-  initializeCoreBinary();
+  await initializeCoreBinary();
   IC.isar_connect_dart_api(NativeApi.postCObject.cast());
 
   return using((Arena alloc) async {

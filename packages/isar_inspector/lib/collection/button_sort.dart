@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
 import 'package:isar/isar.dart';
+import 'package:material_ui/material_ui.dart';
 
 class SortButtons extends StatelessWidget {
   const SortButtons({

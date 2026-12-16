@@ -6,7 +6,6 @@ import 'dart:html';
 import 'dart:math';
 
 import 'package:clickup_fading_scroll/clickup_fading_scroll.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:isar/isar.dart';
 import 'package:isar_inspector/collection/button_prev_next.dart';
@@ -16,6 +15,7 @@ import 'package:isar_inspector/connect_client.dart';
 import 'package:isar_inspector/object/isar_object.dart';
 import 'package:isar_inspector/query_builder/query_group.dart';
 import 'package:isar_inspector/util.dart';
+import 'package:material_ui/material_ui.dart';
 
 const objectsPerPage = 20;
 
