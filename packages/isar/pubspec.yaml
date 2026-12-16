@@ -10,7 +10,7 @@ funding:
   - https://github.com/sponsors/leisim/
 
 environment:
-  sdk: ">=3.13.5 <4.0.0"
+  sdk: ">=3.14.3 <4.0.0"
 
 dependencies:
   ffi: ^2.2.0
